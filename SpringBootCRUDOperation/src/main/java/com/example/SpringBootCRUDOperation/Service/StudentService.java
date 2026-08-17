@@ -20,22 +20,19 @@ public class StudentService {
     public Student createStudent(Student studentReq){
         // business logic
 
-        Student studentResp = studentRepository.save(studentReq);
-        return studentResp;
+        return studentRepository.save(studentReq);
     }
 
     // Get one student
     public Student getOneStudent(Long id){
         // business logic
 
-        Student studentResp = studentRepository.findById(id).orElse(null);
-        return studentResp;
+        return studentRepository.findById(id).orElse(null);
     }
 
     // Get all student
     public List<Student> getAllStudent(){
-        List<Student> studentList = studentRepository.findAll();
-        return studentList;
+        return studentRepository.findAll();
     }
 
     //update student
@@ -59,7 +56,7 @@ public class StudentService {
 
     // Delete student
     public Boolean deleteStudent(Long id){
-        Boolean isStudent = studentRepository.existsById(id);
+        boolean isStudent = studentRepository.existsById(id);
 
         if (!isStudent) return false;
 
