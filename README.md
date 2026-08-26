@@ -209,20 +209,13 @@ Record Deleted successfully
 
 ---
 
-## 📄 Architecture & Implementation Document
+## 📄 Architecture & Implementation Documents
 
-A detailed **Architecture & Implementation PDF** — covering system design, data flow diagrams, request lifecycle, and design decisions — is available below.
+Detailed PDFs covering system design, data flow, request lifecycle, and implementation decisions:
 
-📎 **[Simple CRUD operations (PDF)]([./docs/architecture-and-implementation.pdf](https://github.com/mahbuburrahman21/CRUD-operation-in-SpringBoot-MySQL/blob/541a9f6280afdbbda9811b29d402820307906826/docs/CRUD%20operation%20%2B%20Client%20Server%20Architecture.pdf))**
-📎 **[Include soft delete (PDF)]([[./docs/architecture-and-implementation.pdf](https://github.com/mahbuburrahman21/CRUD-operation-in-SpringBoot-MySQL/blob/541a9f6280afdbbda9811b29d402820307906826/docs/CRUD%20operation%20%2B%20Client%20Server%20Architecture.pdf](https://github.com/mahbuburrahman21/CRUD-operation-in-SpringBoot-MySQL/blob/541a9f6280afdbbda9811b29d402820307906826/docs/Include%20Soft-Delete%20in%20CRUD.pdf)))**
+📎 **[Simple CRUD Operations (PDF)](https://github.com/mahbuburrahman21/CRUD-operation-in-SpringBoot-MySQL/blob/main/docs/CRUD%20operation%20%2B%20Client%20Server%20Architecture.pdf)**
 
-> Place your PDF file inside a `docs/` folder at the project root and name it `architecture-and-implementation.pdf`, or update the link above to match your file's name/location.
-
-```
-project-root/
-└── docs/
-    └── architecture-and-implementation.pdf
-```
+📎 **[Soft Delete Implementation (PDF)](https://github.com/mahbuburrahman21/CRUD-operation-in-SpringBoot-MySQL/blob/main/docs/Include%20Soft-Delete%20in%20CRUD.pdf)**
 
 ---
 
