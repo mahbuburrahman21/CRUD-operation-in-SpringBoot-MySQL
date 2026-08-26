@@ -1,12 +1,15 @@
 package com.example.SpringBootCRUDOperation.Entity;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
 @Entity
 public class Student { // Error: Persistent entity 'Student' should have primary key
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private String name;
@@ -14,6 +17,7 @@ public class Student { // Error: Persistent entity 'Student' should have primary
     private int age;
     private int rollNo;
     private String subject;
+    private Boolean deleted;
 
     public Long getId() {
         return id;
@@ -61,5 +65,13 @@ public class Student { // Error: Persistent entity 'Student' should have primary
 
     public void setSubject(String subject) {
         this.subject = subject;
+    }
+
+    public Boolean getDeleted() {
+        return deleted;
+    }
+
+    public void setDeleted(Boolean deleted) {
+        this.deleted = deleted;
     }
 }

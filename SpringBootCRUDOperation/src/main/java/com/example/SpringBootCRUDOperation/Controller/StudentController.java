@@ -27,8 +27,8 @@ public class StudentController {
     }
 
     // Get one student
-    @GetMapping("/get/{id}")
-    public ResponseEntity<Student> getOneStudent(@PathVariable Long id){
+    @GetMapping("/get")
+    public ResponseEntity<Student> getOneStudent(@RequestParam Long id){
         Student studentResp = studentService.getOneStudent(id);
 
         if (studentResp == null){
@@ -54,8 +54,8 @@ public class StudentController {
     }
 
     // Update student information
-    @PutMapping("/update/{id}")
-    public ResponseEntity<Student> updateStudent(@PathVariable Long id, @RequestBody Student studentReq){
+    @PutMapping("/update")
+    public ResponseEntity<Student> updateStudent(@RequestParam Long id, @RequestBody Student studentReq){
         Student studentResp = studentService.updateStudent(id, studentReq);
 
         if (studentResp == null){
@@ -68,9 +68,21 @@ public class StudentController {
     }
 
     // Delete by id
-    @DeleteMapping("/delete/{id}")
-    public ResponseEntity<String> deleteStudent(@PathVariable Long id){
+    @DeleteMapping("/delete")
+    public ResponseEntity<String> deleteStudent(@RequestParam Long id){
         Boolean isDeleted = studentService.deleteStudent(id);
+
+        if(!isDeleted){
+            return ResponseEntity.notFound().build();
+        }
+
+        return ResponseEntity.ok("Record Deleted successfully");
+    }
+
+    // Soft Delete
+    @PatchMapping("/delete-soft")
+    public ResponseEntity<String> deleteStudentSoftly(@RequestParam Long id){
+        boolean isDeleted = studentService.deleteStudentSoftly(id);
 
         if(!isDeleted){
             return ResponseEntity.notFound().build();
